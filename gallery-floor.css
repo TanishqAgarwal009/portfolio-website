@@ -1,0 +1,46 @@
+/* The floor meets the door thresholds and the bases of the pots. */
+.world,.light-theme .world {
+  --floor-depth:6svh;
+  --door-sizing-floor:clamp(48px,9svh,110px);
+  min-height:calc(100svh - var(--header-height,72px));
+  padding-bottom:var(--floor-depth);
+}
+.world .doors .door-frame {
+  height:clamp(180px,calc(100svh - var(--header-height,72px) - var(--door-sizing-floor) - 160px),680px);
+  width:min(100%,calc(clamp(180px,100svh - var(--header-height,72px) - var(--door-sizing-floor) - 160px,680px) * .51));
+}
+.world::after,.light-theme .world::after {
+  height:var(--floor-depth);border:0;border-top:2px solid #b58c5b;
+  background:
+    url("assets/gallery-floor.svg") center top / 100% 100% no-repeat,
+    radial-gradient(ellipse at 50% 0%,#a17a4855,transparent 65%),
+    linear-gradient(#4b3b2d 0%,#302a25 22%,#211f1e 100%);
+  box-shadow:0 -3px 16px #c3934b44;
+}
+.gallery-plant {
+  bottom:calc(var(--floor-depth) - 12px);
+  height:min(34svh,320px);
+  filter:none;
+}
+.gallery-plant::after {
+  content:"";position:absolute;bottom:2px;left:22%;width:56%;height:9px;
+  border-radius:50%;background:#100d0b99;filter:blur(3px);z-index:-1;
+}
+.world .door:focus .door-frame {outline:1px solid #f0c37d;outline-offset:4px}
+.world .door .door-panel {background-color:var(--custom-gate-color,var(--gate-color))}
+@media(min-width:801px) {
+  .world,.light-theme .world {
+    height:calc(100svh - var(--header-height,72px));min-height:0;
+    justify-content:flex-start;
+  }
+  .world .doors {flex:1;min-height:0;align-items:stretch}
+  .world .door {display:flex;align-items:end;height:100%;min-height:0}
+  .world .doors .door-frame {height:100%;max-height:680px;width:auto;max-width:100%;aspect-ratio:.51}
+}
+@media(max-width:800px) {
+  .world,.light-theme .world {padding-bottom:var(--floor-depth)}
+  .world .doors .door-frame {
+    height:min(29svh,230px);width:min(100%,calc(min(29svh,230px) * .6));
+  }
+}
+

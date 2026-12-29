@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin login — Portfolio Studio</title>
+  <link rel="stylesheet" href="login.css?v=1">
+  <script defer src="login.js?v=1"></script>
+</head>
+<body>
+  <main class="login-card">
+    <a class="back-link" href="../">← Public portfolio</a>
+    <div class="brand-mark" aria-hidden="true">N</div>
+    <p class="eyebrow">PORTFOLIO STUDIO</p>
+    <h1>Admin login</h1>
+    <p class="intro">Sign in to manage the portfolio.</p>
+    <form id="login-form">
+      <label for="username">Login ID</label>
+      <input id="username" name="username" autocomplete="username" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <p id="login-error" role="alert" aria-live="polite"></p>
+      <button type="submit">Sign in</button>
+    </form>
+  </main>
+</body>
+</html>
