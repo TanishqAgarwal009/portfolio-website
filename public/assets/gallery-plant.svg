@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 320">
+  <style>
+    .foliage {transform-origin:80px 246px;animation:sway 5s ease-in-out infinite}
+    .leaf-a,.leaf-b {transform-origin:80px 246px}
+    .leaf-a {animation:rustle 3.8s ease-in-out infinite}
+    .leaf-b {animation:rustle 4.6s ease-in-out infinite reverse}
+    @keyframes sway {0%,100% {transform:rotate(-1.5deg)} 50% {transform:rotate(2deg)}}
+    @keyframes rustle {0%,100% {transform:rotate(-.8deg)} 50% {transform:rotate(1.5deg)}}
+    @media (prefers-reduced-motion:reduce) {.foliage,.leaf-a,.leaf-b {animation:none}}
+  </style>
+  <defs>
+    <linearGradient id="leaf" x2="1" y2="1">
+      <stop stop-color="#a7ad5b"/><stop offset=".46" stop-color="#526b38"/><stop offset="1" stop-color="#263c27"/>
+    </linearGradient>
+    <linearGradient id="pot">
+      <stop stop-color="#14191a"/><stop offset=".24" stop-color="#4b4740"/><stop offset=".46" stop-color="#242624"/><stop offset="1" stop-color="#101514"/>
+    </linearGradient>
+    <g id="frond" fill="url(#leaf)" stroke="#718348" stroke-width=".7">
+      <path d="M80 246 Q74 142 28 56" fill="none" stroke="#687547" stroke-width="2"/>
+      <path d="M34 67 Q16 51 9 31 Q32 44 38 76Z M42 83 Q17 73 8 55 Q31 62 47 92Z
+      M49 101 Q21 96 9 80 Q36 83 53 111Z M56 119 Q28 117 13 103 Q40 104 60 131Z
+      M62 139 Q33 138 19 126 Q44 124 66 150Z M68 160 Q41 160 25 149 Q48 146 72 174Z
+      M73 181 Q48 183 31 173 Q54 168 76 194Z
+      M35 69 Q36 47 26 28 Q49 44 42 84Z M45 90 Q49 64 42 46 Q62 67 51 106Z
+      M54 112 Q63 83 58 66 Q76 91 60 129Z M62 135 Q76 105 72 86 Q87 116 68 153Z
+      M69 158 Q87 132 86 111 Q98 140 74 178Z M75 183 Q97 157 100 140 Q106 167 79 204Z"/>
+    </g>
+  </defs>
+  <g class="foliage">
+    <g class="leaf-a">
+      <use href="#frond" transform="translate(5 0) rotate(-14 80 245)"/>
+      <use href="#frond" transform="translate(28 -10) rotate(12 80 245)"/>
+    </g>
+    <g class="leaf-b">
+      <use href="#frond" transform="translate(160 0) scale(-1 1) rotate(-8 80 245)"/>
+      <use href="#frond" transform="translate(134 -5) scale(-1 1) rotate(14 80 245)"/>
+    </g>
+  </g>
+  <path d="M48 244 Q80 238 112 244 L105 304 Q80 315 55 304Z" fill="url(#pot)" stroke="#62594a"/>
+  <ellipse cx="80" cy="244" rx="32" ry="6" fill="#191e18" stroke="#6c6049"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 660" fill="none">
+ <defs>
+  <linearGradient id="wall" x2=".85" y2="1"><stop stop-color="#1c211e"/><stop offset=".55" stop-color="#0d1110"/><stop offset="1" stop-color="#171913"/></linearGradient>
+  <linearGradient id="rim" x2=".85" y2="1"><stop stop-color="#f4d89b"/><stop offset=".32" stop-color="#a17e48"/><stop offset=".58" stop-color="#59472f"/><stop offset=".85" stop-color="#c9a76c"/><stop offset="1" stop-color="#403826"/></linearGradient>
+  <linearGradient id="face" x2=".8" y2="1"><stop stop-color="#252a22"/><stop offset=".5" stop-color="#111511"/><stop offset="1" stop-color="#090c0a"/></linearGradient>
+  <linearGradient id="base" x2="0" y2="1"><stop stop-color="#36362a"/><stop offset=".25" stop-color="#1c2119"/><stop offset="1" stop-color="#0b0e0b"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#d6a353" stop-opacity=".22"/><stop offset="1" stop-color="#d6a353" stop-opacity="0"/></radialGradient>
+  <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".5" fill="#d6c19c" opacity=".16"/><circle cx="5" cy="5" r=".5" fill="#000" opacity=".4"/></pattern>
+ </defs>
+ <path fill="url(#wall)" d="M0 0h520v660H0z"/>
+ <ellipse cx="265" cy="514" rx="255" ry="130" fill="url(#light)"/>
+ <g stroke="#a58b60" opacity=".13"><path d="M-100 360C-15 40 300-70 590 40M-100 380C0 60 320-50 600 60M-100 405C20 80 330-20 610 84"/><path d="M-40 500Q180 270 550 250"/></g>
+ <path d="M74 540V256a186 186 0 0 1 372 0v284z" fill="#151a14" stroke="#514731" stroke-width="2"/>
+ <path d="M88 539V255a172 172 0 0 1 344 0v284z" fill="#111510" stroke="url(#rim)" stroke-width="2.5"/>
+ <path d="M104 538V256a156 156 0 0 1 312 0v282z" fill="url(#face)" stroke="#b6965a" stroke-opacity=".65"/>
+ <path d="M115 536V258a145 145 0 0 1 290 0v278" stroke="#b6965a" stroke-opacity=".2"/>
+ <path d="M106 448q96-102 310-117" stroke="#c0a26d" stroke-opacity=".12"/>
+ <path d="M61 537q199-17 398 0v38q-199 23-398 0z" fill="url(#base)" stroke="#675638"/>
+ <ellipse cx="260" cy="537" rx="199" ry="12" fill="#26281d" stroke="url(#rim)"/>
+ <path d="M0 590q260-22 520 0M0 622q260-25 520 0" stroke="#b18c52" stroke-opacity=".13"/>
+ <path fill="url(#grain)" d="M0 0h520v660H0z"/>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-webstie",
+  "version": "1.0.0",
+  "description": "The public portfolio loads published content from the local studio database, falling back to `content.json` before the first save.",
+  "main": "about-editorial.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
