@@ -17,5 +17,8 @@
   "license": "ISC",
   "devDependencies": {
     "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "convex": "^1.52.0"
   }
 }
